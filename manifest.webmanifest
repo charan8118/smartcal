@@ -1,0 +1,9 @@
+{
+  "name": "SCAL — Smart Math, Currency & Gym Studio",
+  "short_name": "SCAL",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#4f46e5",
+  "description": "26 everyday calculators, currency exchange, gym & health studio, and AI tutor."
+}
